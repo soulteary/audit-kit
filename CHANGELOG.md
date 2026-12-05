@@ -10,6 +10,13 @@ also changes the module path. The current one is
 
 ## [Unreleased]
 
+## [2.1.9] - 2026-12-05
+
+### Changed
+
+- Update `go-redis/v9` to v9.24.1, `go-sql-driver/mysql` to v1.11.0, and `modernc.org/sqlite` to v1.64.0.
+- Update the test Redis server, `miniredis/v2`, to v2.41.0.
+
 ## [2.1.8] - 2026-11-25
 
 ### Changed
@@ -370,6 +377,7 @@ needs rewriting — but the observable behaviour changes.
   instead of panicking with a slice-bounds error.
 - **Table names are validated as ASCII `[a-zA-Z0-9_]`.**
 
-[Unreleased]: https://github.com/soulteary/audit-kit/compare/v2.1.4...HEAD
+[Unreleased]: https://github.com/soulteary/audit-kit/compare/v2.1.9...HEAD
+[2.1.9]: https://github.com/soulteary/audit-kit/compare/v2.1.8...v2.1.9
 [2.1.4]: https://github.com/soulteary/audit-kit/compare/v2.1.3...v2.1.4
 [2.1.3]: https://github.com/soulteary/audit-kit/compare/v2.1.2...v2.1.3
